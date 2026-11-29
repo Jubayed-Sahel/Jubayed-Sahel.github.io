@@ -60,4 +60,12 @@ footer { width:min(1180px,calc(100% - 48px)); margin:auto; padding:24px 0; borde
 @media (max-width:620px) { .nav nav a[href="#projects"] { display:none; } }
 @media (max-width:520px) { .nav { height:70px; } .nav nav { gap:14px; } .hero { padding-top:50px; } .hero h1 { font-size:4.1rem; } footer { flex-direction:column; gap:7px; } }
 @media (prefers-reduced-motion:reduce) { html { scroll-behavior:auto; } }
-
+.training { padding:100px max(24px,calc((100vw - 1180px)/2)); background:#edf4f3; }
+.training-grid { display:grid; grid-template-columns:1fr 1fr; gap:64px; border-top:1px solid var(--line); padding-top:36px; }
+.training h3 { margin:12px 0 18px; font-size:1.65rem; letter-spacing:-.035em; }
+.training-grid p:not(.type),.training-labs { color:var(--muted); line-height:1.65; }
+.training-labs { padding-left:20px; }
+.training-labs li { margin-bottom:14px; }
+.training-tags { display:flex; flex-wrap:wrap; gap:8px; padding:0; margin:22px 0 0; list-style:none; }
+.training-tags li { border:1px solid var(--line); padding:7px 10px; font-size:.72rem; }
+@media (max-width:760px) { .training-grid { grid-template-columns:1fr; gap:24px; } .nav nav { gap:16px; } }
