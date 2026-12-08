@@ -98,20 +98,21 @@
     <section class="research" id="research">
       <div class="section-heading">
         <p>Research</p>
-        <h2>Measuring trust<br>in IDS explanations.</h2>
+        <h2>Can we trust<br>an intrusion alert?</h2>
       </div>
       <div class="research-grid">
         <div class="research-copy">
-          <p class="type">Explainable AI · Network security</p>
-          <h3>Quantitative XAI for Network Intrusion Detection</h3>
-          <p>A reproducible framework for testing whether feature explanations behind intrusion alerts can be measured rather than only visualized. The study evaluates Random Forest and XGBoost on CIC-IDS2017 and leakage-controlled UNSW-NB15, then compares TreeSHAP and LIME across fidelity, stability, latency, calibration, and robustness.</p>
-          <p class="research-status">Current status: manuscript artifact prepared for peer review; not yet peer reviewed or accepted by an IEEE venue.</p>
+          <p class="type">CSE498R · Explainable AI · Network security</p>
+          <h3>How Traffic Sources and Feature Masking Shape Explainable Intrusion Detection</h3>
+          <p>My research asks two practical questions: why does an intrusion detector flag traffic as suspicious, and can we trust that explanation on a different network? With my coauthors, I audited Random Forest and XGBoost detectors using TreeSHAP and LIME on GeNIS2025 enterprise flows and Gotham2025 IoT packets.</p>
+          <p>We tested how explanations change when important feature values are replaced in different ways, and how detectors perform when entire traffic sources are kept out of training. The findings show that explanation rankings depend on the masking method, while strong results on familiar traffic can hide missed attacks and high false-alarm rates elsewhere. This is an offline research pipeline, rather than a live monitoring or attack-blocking system.</p>
+          <p class="research-status">Jubayed Ahmed Sahel, Nafiul Alam Chowdhury, and Shadman Shihab · Journal manuscript in preparation, 2026. Supervisor: Rifat Ahmed Hassan, North South University.</p>
           <a class="research-link" href="https://github.com/Jubayed-Sahel/Intrusion-Detection-System-Research">View research repository <span>↗</span></a>
         </div>
         <dl class="research-facts">
-          <div><dt>2</dt><dd>benchmark datasets</dd></div>
-          <div><dt>40</dt><dd>matched test flows per configuration</dd></div>
-          <div><dt>8/8</dt><dd>TreeSHAP top-versus-random control passes</dd></div>
+          <div><dt>2</dt><dd>primary datasets: GeNIS2025 and Gotham2025</dd></div>
+          <div><dt>40</dt><dd>primary predictive model fits</dd></div>
+          <div><dt>24</dt><dd>paired explanation comparisons across eight settings and three seeds</dd></div>
         </dl>
       </div>
     </section>
